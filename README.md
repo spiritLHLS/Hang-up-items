@@ -995,5 +995,5 @@ Anyone who views this item in any way or directly or indirectly uses any script 
 
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/spiritLHLS/Hang-up-items.svg)](https://starchart.cc/spiritLHLS/Hang-up-items)
+[![Stargazers over time](https://api.star-history.com/chart?repos=spiritLHLS/Hang-up-items&type=date)](https://starchart.cc/spiritLHLS/Hang-up-items)
 
