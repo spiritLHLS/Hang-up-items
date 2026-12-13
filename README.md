@@ -422,7 +422,7 @@ https://ezoic.com/?tap_a=6182-5778c2&tap_s=3024450-2f94e4
 
 **可挂服务器的第一推荐项目！**
 
-注册链接(获得5刀初始金)：https://traffmonetizer.com/?aff=247346
+注册链接(获得5刀初始金)：https://traffmonetizer.io/?aff=247346
 
 挂闲置流量，这个收益比上面的高，在这里注册后修改下面一键命令最后的token即可一键安装
 
